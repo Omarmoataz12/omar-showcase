@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://omarmoataz12.github.io/omar-showcase/sitemap.xml
